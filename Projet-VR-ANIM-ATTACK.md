@@ -35,6 +35,7 @@ J’ai besoin d’approfondir ma maîtrise des outils spécifiques d’Unity. J�
 - Développer une autonomie technique en apprenant à contourner certains problèmes en utilisant des simulateurs VR sur Mac pour continuer à progresser sans dépendre uniquement du matériel physique.
 
 ### Flavio MARTINS SOARES
+J'ai découvert un moteur de jeu intéressant et intuitif. Cependant une certaine rigueur est nécessaire pour faire communiquer chaque élément ensemble ce qui m'a manqué durant le projet. Je dois me familiariser plus avec l'utilisation de design pattern comme l'observateur qui m'aurait épargner bien des soucis. 
 
 
 ### Zinedine BENZOUA
