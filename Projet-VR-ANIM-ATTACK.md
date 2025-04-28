@@ -27,10 +27,16 @@ Participation aux phases de test et identification des problèmes d'intégration
 
 ### Saffana SALAOUDINE
 
+J’ai besoin d’approfondir ma maîtrise des outils spécifiques d’Unity. J’ai aussi mal anticipé le fait de m’être lancée dans la conception d’un menu Unity pour le jeu, puisque je l’ai créé en 2D. Je n’ai donc pas pu réinvestir ça. Afin d’éviter cela j’aurai du chercher des tutoriels ciblés VR dès le début et effectuer des tests avec le casque. Il aurait fallu aussi anticiper les contraintes techniques liées au matériel : puisque le câble du casque a quelquefois eu un peu de mal à se connecter, la mise au point avant chaque test peut être longue.
+
+**Ce que j’aurais changé pour améliorer la conduite du projet** : 
+- Renforcer mes compétences techniques en pratiquant plus d'exercices sur la conception et l'intégration d'interfaces VR.
+- Anticiper les contraintes matérielles en testant plus tôt la compatibilité de mon environnement de travail pour éviter les blocages techniques pendant le projet.
+- Développer une autonomie technique en apprenant à contourner certains problèmes en utilisant des simulateurs VR sur Mac pour continuer à progresser sans dépendre uniquement du matériel physique.
 
 ### Flavio MARTINS SOARES
 
 
 ### Zinedine BENZOUA
-
+J’ai eu du mal avec GitHub (j’ai du refaire 4 fois ce que j’ai fait à cause de mauvais push). Il y a également des problèmes avec le casque qui marchait 1 fois sur 20 sur mon ordi. 
 
